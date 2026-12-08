@@ -134,3 +134,11 @@ date = "2027-09-09"
 time = "15:00"
 kind = "private"
 status = "booked"
+
+[[slots]]
+date = "2026-12-19"
+time = "17:30"
+kind = "event"
+status = "free"
+title = "Lichter-Sternenfahrt der Trecker"
+link = "/aktuelles/lichter-sternenfahrt-2026/"
