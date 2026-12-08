@@ -138,6 +138,7 @@ status = "booked"
 [[slots]]
 date = "2026-12-19"
 time = "17:30"
+duration_min = 390
 kind = "event"
 status = "free"
 title = "Lichter-Sternenfahrt der Trecker"
