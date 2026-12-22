@@ -21,3 +21,23 @@ hide_hero = true
     <p>Wir freuen uns auf euch.</p>
   </div>
 </div>
+
+## So war der Abend
+
+Viele Menschen sind an die Mühle gekommen. Bei Lichterketten und einem leuchtenden Tannenbaum standen wir im Garten zusammen, mit einem warmen Getränk in der Hand.
+
+<div class="post-images">
+  <img src="/imgs/lichter-sternenfahrt-2026/lichter-sternenfahrt-2026-02.jpg">
+  <img src="/imgs/lichter-sternenfahrt-2026/lichter-sternenfahrt-2026-03.jpg">
+  <img src="/imgs/lichter-sternenfahrt-2026/lichter-sternenfahrt-2026-04.jpg">
+  <img src="/imgs/lichter-sternenfahrt-2026/lichter-sternenfahrt-2026-06.jpg">
+</div>
+
+Auch der Weihnachtsmann war da. An der Mühlentür haben sich die Kinder um ihn versammelt.
+
+<div class="post-images">
+  <img src="/imgs/lichter-sternenfahrt-2026/lichter-sternenfahrt-2026-05.jpg" style="object-position: center 25%">
+  <img src="/imgs/lichter-sternenfahrt-2026/lichter-sternenfahrt-2026-07.jpg">
+</div>
+
+Es war ein schöner Abend. Danke an alle, die dabei waren und mitgeholfen haben.

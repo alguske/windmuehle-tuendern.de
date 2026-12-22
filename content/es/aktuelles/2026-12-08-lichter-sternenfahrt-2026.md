@@ -21,3 +21,23 @@ hide_hero = true
     <p>Os esperamos.</p>
   </div>
 </div>
+
+## Así fue la noche
+
+Mucha gente se acercó al molino. Estuvimos juntos en el jardín con una bebida caliente en la mano, entre guirnaldas de luces y un árbol de Navidad iluminado.
+
+<div class="post-images">
+  <img src="/imgs/lichter-sternenfahrt-2026/lichter-sternenfahrt-2026-02.jpg">
+  <img src="/imgs/lichter-sternenfahrt-2026/lichter-sternenfahrt-2026-03.jpg">
+  <img src="/imgs/lichter-sternenfahrt-2026/lichter-sternenfahrt-2026-04.jpg">
+  <img src="/imgs/lichter-sternenfahrt-2026/lichter-sternenfahrt-2026-06.jpg">
+</div>
+
+También vino Papá Noel. Los niños se reunieron a su alrededor en la puerta del molino.
+
+<div class="post-images">
+  <img src="/imgs/lichter-sternenfahrt-2026/lichter-sternenfahrt-2026-05.jpg" style="object-position: center 25%">
+  <img src="/imgs/lichter-sternenfahrt-2026/lichter-sternenfahrt-2026-07.jpg">
+</div>
+
+Fue una noche muy bonita. Gracias a todos los que vinieron y a todos los que ayudaron.
