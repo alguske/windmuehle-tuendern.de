@@ -69,6 +69,11 @@
     <!-- Lightbox modal -->
     {% include "partials/lightbox.html" %}
 
+    {% if config.extra.snow.enabled %}
+    <canvas class="snow" data-from="{{ config.extra.snow.from }}" data-until="{{ config.extra.snow.until }}" aria-hidden="true" hidden></canvas>
+    <script src="/js/snow.js" defer></script>
+    {% endif %}
+
     <!-- JavaScript -->
     <script src="/js/lightbox.js" defer></script>
     <script src="/js/mobile-menu.js" defer></script>
