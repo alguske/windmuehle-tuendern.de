@@ -59,9 +59,17 @@ class Snow {
   }
 
   resize() {
+    const { clientWidth: width, clientHeight: height } = this.canvas;
+    if (width === this.width && height === this.height) return;
+
+    this.flakes.forEach((flake) => {
+      flake.x *= width / this.width;
+      flake.y *= height / this.height;
+    });
+    this.width = width;
+    this.height = height;
+
     const ratio = Math.min(window.devicePixelRatio || 1, 2);
-    this.width = this.canvas.clientWidth;
-    this.height = this.canvas.clientHeight;
     this.canvas.width = this.width * ratio;
     this.canvas.height = this.height * ratio;
     this.context.setTransform(ratio, 0, 0, ratio, 0, 0);
